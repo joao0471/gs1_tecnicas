@@ -4,9 +4,9 @@ Projeto desenvolvido para a disciplina de Técnicas Avançadas de Programação 
 Esta API em Java com Spring Boot é responsável pelo controle e persistência dos recursos da base lunar (água, energia, climatização).
 
 ## Integrantes
-* João Vitor Custódio da Silveira - RM: [Seu RM]
-* [Nome do Integrante 2] - RM: [RM]
-* [Nome do Integrante 3] - RM: [RM]
+* Arthur Nunes Sandes - RM: 562556
+* Davi Fontes Silva - RM: 561697
+* João Vitor Custódio da Silveira - RM: 562126
 
 ## Tecnologias Utilizadas
 * Java / Spring Boot
